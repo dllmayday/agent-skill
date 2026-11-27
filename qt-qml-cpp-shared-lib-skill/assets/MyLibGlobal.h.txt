@@ -1,0 +1,9 @@
+#pragma once
+
+#include <QtCore/QtGlobal>
+
+#if defined(MYQMLLIB_LIBRARY)
+#  define MYQMLLIB_EXPORT Q_DECL_EXPORT
+#else
+#  define MYQMLLIB_EXPORT Q_DECL_IMPORT
+#endif

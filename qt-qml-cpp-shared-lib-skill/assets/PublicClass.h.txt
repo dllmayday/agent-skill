@@ -1,0 +1,15 @@
+#pragma once
+
+#include <MyQmlLib/MyQmlLibGlobal.h>
+#include <QObject>
+#include <QString>
+
+class MYQMLLIB_EXPORT MyService : public QObject
+{
+    Q_OBJECT
+
+public:
+    explicit MyService(QObject *parent = nullptr);
+
+    QString process(const QString &input) const;
+};
